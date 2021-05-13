@@ -4,6 +4,8 @@ Papers
 
 [Monte Carlo Tree Search:  A Review of Recent Modifications and Applications](https://arxiv.org/pdf/2103.04931.pdf)
 
+[Julien's Bachelor Thesis](https://github.com/pikaju/bachelors-thesis/blob/master/Bachelor's%20thesis%20by%20Julien%20Scholz.pdf)
+
 Books
 
 [Sutton + Bartko](https://web.stanford.edu/class/psych209/Readings/SuttonBartoIPRLBook2ndEd.pdf)
