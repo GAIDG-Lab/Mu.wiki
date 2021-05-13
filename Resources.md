@@ -3,3 +3,5 @@
 [Monte Carlo Tree Search:  A Review of Recent Modifications and Applications](https://arxiv.org/pdf/2103.04931.pdf)
 
 [Sutton + Bartko](https://web.stanford.edu/class/psych209/Readings/SuttonBartoIPRLBook2ndEd.pdf)
+
+[Muzero explained](https://www.youtube.com/watch?v=We20YSAJZSE)
