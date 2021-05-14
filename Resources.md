@@ -8,6 +8,9 @@ Papers
 
 [Improving Monte Carlo Tree Search with Artificial Neural Networks without Heuristics](https://www.mdpi.com/2076-3417/11/5/2056)
 
+Lectures
+
+[MCTS - Carnegie Melon](https://cmudeeprl.github.io/Spring202010403website/assets/lectures/s20_lecture17.pdf)
 
 Books
 
