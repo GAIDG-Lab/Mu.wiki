@@ -23,3 +23,5 @@ Books
 Videos
 
 [Muzero explained](https://www.youtube.com/watch?v=We20YSAJZSE)
+
+[Muzero presentation](https://www.youtube.com/watch?v=L0A86LmH7Yw)
