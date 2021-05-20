@@ -10,6 +10,8 @@ Papers
 
 [Improving Monte Carlo Tree Search with Artificial Neural Networks without Heuristics](https://www.mdpi.com/2076-3417/11/5/2056)
 
+[Learning Simulation Control in General Game-Playing Agents](https://www.aaai.org/ocs/index.php/AAAI/AAAI10/paper/view/1892/2124)
+
 Lectures
 
 [MCTS - Carnegie Melon](https://cmudeeprl.github.io/Spring202010403website/assets/lectures/s20_lecture17.pdf)
